@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bea5bba2.bin",
-      "hash": "bea5bba2",
-      "size": 1070,
+      "url": "assets/AssetManifest.bin.bddc5f56.json",
+      "hash": "bddc5f56",
+      "size": 1430,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.86028ce3.json",
-      "hash": "86028ce3",
-      "size": 1430,
+      "url": "assets/AssetManifest.efd37461.bin",
+      "hash": "efd37461",
+      "size": 1070,
       "urlHashed": true
     },
     {
@@ -20,9 +20,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/NOTICES.9822643e",
-      "hash": "9822643e",
-      "size": 1411998,
+      "url": "assets/NOTICES.8ee3fa9e",
+      "hash": "8ee3fa9e",
+      "size": 1425154,
       "urlHashed": true
     },
     {
@@ -74,9 +74,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/docs/PRIVACY_POLICY.9781a643.md",
-      "hash": "9781a643",
-      "size": 6039,
+      "url": "assets/docs/PRIVACY_POLICY.badc1912.md",
+      "hash": "badc1912",
+      "size": 8070,
       "urlHashed": true
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "5a3fbb45",
+      "hash": "e064fd79",
       "size": 14750,
       "urlHashed": false
     },
@@ -170,9 +170,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.c2438a87.js",
-      "hash": "c2438a87",
-      "size": 4061310,
+      "url": "main.dart.a4e5183b.js",
+      "hash": "a4e5183b",
+      "size": 4153666,
       "urlHashed": true
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "url": "version.json",
-      "hash": "08799f5b",
+      "hash": "a5cf3294",
       "size": 90,
       "urlHashed": false
     }
