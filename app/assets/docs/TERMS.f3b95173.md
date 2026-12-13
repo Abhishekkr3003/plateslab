@@ -1,10 +1,11 @@
-# Plates Lab Terms of Use
+# Plates Lab Pro Terms of Use
 
 Version 3 — effective 13 December 2026
 
 ## Provider and licence
 
-Plates Lab is provided by Abhishek Kumar. Contact: heykabhi@gmail.com.
+Plates Lab Pro is provided by Abhishek Kumar, trading as Ionforge Apps.
+Contact: heykabhi@gmail.com.
 Subject to these Terms, your applicable store agreement and mandatory law,
 you may install and use the app for your own lawful personal or professional
 calculations. No ownership of the app or third-party components is transferred.
@@ -20,7 +21,7 @@ consistent with it and mandatory law. They do not replace Apple's terms.
 ## Free tools and the one-time Pro licence
 
 Thickness and Time calculations with built-in presets, unit conversions,
-settings, help, legal information and onboarding remain free. Plates Lab Pro
+settings, help, legal information and onboarding remain free. The paid Pro tier
 adds Weight and Efficiency modes, the Hull Cell tool, custom bath/effective
 alloy creation, editing and import, and history saving, browsing, searching,
 export and import.
@@ -38,7 +39,7 @@ ownership of the software or a promise of every future product.
 Apple and Google Play editions are deferred pending paid developer accounts.
 If distributed later, those editions use only their own non-consumable in-app
 purchase and store restore, never website checkout/license entry. Direct keys
-do not unlock those store editions. There is no Plates Lab account or automatic
+do not unlock those store editions. There is no Plates Lab Pro account or automatic
 transfer between direct commerce and Apple/Google store entitlements.
 
 ## Optional Apple 14-day Trial

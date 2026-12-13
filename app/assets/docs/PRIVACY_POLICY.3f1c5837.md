@@ -1,15 +1,16 @@
-# Plates Lab privacy policy
+# Plates Lab Pro privacy policy
 
 Effective date: 13 December 2026
 
 ## Publisher and contact
 
-Plates Lab is provided by Abhishek Kumar. For privacy or support questions,
+Plates Lab Pro is provided by Abhishek Kumar, trading as Ionforge Apps.
+For privacy or support questions,
 email heykabhi@gmail.com.
 
 ## On-device calculations
 
-Plates Lab's calculations work offline and run on your device. The app does not
+Plates Lab Pro's calculations work offline and run on your device. The app does not
 send the publisher your inputs, results, history, custom baths or settings.
 There is no app account or developer calculation/history server. Advertising
 services in free Android and web editions process the information described
@@ -43,7 +44,7 @@ services”: https://policies.google.com/technologies/partner-sites and Google's
 privacy policy: https://policies.google.com/privacy. Manage advertising identifiers
 in Android privacy settings and cookies/site storage in your browser. Google
 and its partners control their own retention and deletion; contact them under
-their policies for deletion/privacy rights. Deleting local Plates Lab data
+their policies for deletion/privacy rights. Deleting local Plates Lab Pro data
 does not delete data already processed by advertising services.
 
 ## Local storage and deletion
@@ -81,7 +82,7 @@ Other applications or clipboard services may be able to read clipboard data;
 use a destination you trust and clear sensitive copies when no longer needed.
 
 You control exported copies and their destination's policies apply. Deleting
-data in Plates Lab does not delete exports, clipboard copies or existing
+data in Plates Lab Pro does not delete exports, clipboard copies or existing
 backups. Android app backup and device transfer are disabled by the app's
 configuration. On Apple platforms, operating-system backups may include app
 data according to your device settings. We do not promise that your operating
@@ -108,7 +109,7 @@ They may also process platform diagnostics. On Android, the official Play
 Billing SDK includes Google's network transport for store operational
 communication and can access the network and connection state. The app does
 not provide your calculations, history or custom baths to this SDK.
-The publisher does not receive your payment-card details through Plates Lab.
+The publisher does not receive your payment-card details through Plates Lab Pro.
 There is no app account system. The direct app
 does not contact the license service to activate or check a saved license.
 
@@ -133,7 +134,7 @@ records are controlled by those providers, not the app.
 
 ## Audience and changes
 
-Plates Lab is a professional-reference calculator, not a service aimed at
+Plates Lab Pro is a professional-reference calculator, not a service aimed at
 children; its intended audience is 18 and over. It does not collect age information.
 Policy updates will carry a new
 effective date and be included with the app and its published policy page.

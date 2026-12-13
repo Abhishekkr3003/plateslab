@@ -58,7 +58,7 @@ $('purchase-form').addEventListener('submit', async event => {
     const order = await api('order', {currency: 'INR'});
     const checkout = new window.Razorpay({
       key: order.key_id, order_id: order.order_id, amount: order.amount,
-      currency: order.currency, name: 'Plates Lab', description: 'Pro — one-time license',
+      currency: order.currency, name: 'Plates Lab Pro', description: 'Pro — one-time license',
       prefill: {email: $('purchase-email').value.trim()},
       readonly: {email: true},
       modal: {ondismiss() {
