@@ -2,27 +2,27 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bin.bddc5f56.json",
-      "hash": "bddc5f56",
-      "size": 1430,
+      "url": "assets/AssetManifest.bin.c35c3694.json",
+      "hash": "c35c3694",
+      "size": 3162,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.efd37461.bin",
-      "hash": "efd37461",
-      "size": 1070,
+      "url": "assets/AssetManifest.f290a86b.bin",
+      "hash": "f290a86b",
+      "size": 2368,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.318e5a4a.json",
-      "hash": "318e5a4a",
-      "size": 866,
+      "url": "assets/FontManifest.3eda81e2.json",
+      "hash": "3eda81e2",
+      "size": 2009,
       "urlHashed": true
     },
     {
-      "url": "assets/NOTICES.8ee3fa9e",
-      "hash": "8ee3fa9e",
-      "size": 1425154,
+      "url": "assets/NOTICES.3e00d6b8",
+      "hash": "3e00d6b8",
+      "size": 1426321,
       "urlHashed": true
     },
     {
@@ -74,6 +74,18 @@
       "urlHashed": true
     },
     {
+      "url": "assets/assets/licenses/Lucide-Flutter-MIT.e314b096.txt",
+      "hash": "e314b096",
+      "size": 1063,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/licenses/Lucide-ISC.b495047b.txt",
+      "hash": "b495047b",
+      "size": 3208,
+      "urlHashed": true
+    },
+    {
       "url": "assets/docs/PRIVACY_POLICY.badc1912.md",
       "hash": "badc1912",
       "size": 8070,
@@ -86,9 +98,51 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.e6aebb0e.otf",
-      "hash": "e6aebb0e",
-      "size": 7224,
+      "url": "assets/fonts/MaterialIcons-Regular.33f1c1f3.otf",
+      "hash": "33f1c1f3",
+      "size": 6340,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w100.090d2b41.ttf",
+      "hash": "090d2b41",
+      "size": 513688,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w200.4ae59e20.ttf",
+      "hash": "4ae59e20",
+      "size": 562256,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w300.27c17cd2.ttf",
+      "hash": "27c17cd2",
+      "size": 567616,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w400.ee073187.ttf",
+      "hash": "ee073187",
+      "size": 538224,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w500.710a7eae.ttf",
+      "hash": "710a7eae",
+      "size": 537656,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/build_font/LucideVariable-w600.f6967da9.ttf",
+      "hash": "f6967da9",
+      "size": 583876,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/lucide_icons_flutter/assets/lucide.124e1b04.ttf",
+      "hash": "124e1b04",
+      "size": 2668,
       "urlHashed": true
     },
     {
@@ -123,8 +177,8 @@
     },
     {
       "url": "favicon.png",
-      "hash": "876ae150",
-      "size": 1112,
+      "hash": "e9349449",
+      "size": 659,
       "urlHashed": false
     },
     {
@@ -135,49 +189,49 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "e064fd79",
+      "hash": "c60c20fe",
       "size": 14750,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-192.png",
-      "hash": "4066a074",
-      "size": 6275,
+      "hash": "3d8e9128",
+      "size": 1689,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-512.png",
-      "hash": "f8d44cb3",
-      "size": 15652,
+      "hash": "0fe5d1d6",
+      "size": 4030,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-192.png",
-      "hash": "c7e36e24",
-      "size": 3077,
+      "hash": "3ff4c543",
+      "size": 2126,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-512.png",
-      "hash": "e8722ada",
-      "size": 8384,
+      "hash": "be4b6a31",
+      "size": 4170,
       "urlHashed": false
     },
     {
       "url": "index.html",
-      "hash": "27cead8a",
+      "hash": "a47acc58",
       "size": 1321,
       "urlHashed": false
     },
     {
-      "url": "main.dart.a4e5183b.js",
-      "hash": "a4e5183b",
-      "size": 4153666,
+      "url": "main.dart.d5027b29.js",
+      "hash": "d5027b29",
+      "size": 4159851,
       "urlHashed": true
     },
     {
       "url": "manifest.json",
-      "hash": "25d929a5",
+      "hash": "10a5e907",
       "size": 1015,
       "urlHashed": false
     },
