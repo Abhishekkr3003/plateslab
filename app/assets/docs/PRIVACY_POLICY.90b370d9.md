@@ -1,6 +1,6 @@
 # Plates Lab Pro privacy policy
 
-Effective date: 13 December 2026
+Effective date: 14 December 2026
 
 ## Publisher and contact
 
@@ -15,10 +15,20 @@ send the publisher your inputs, results, history, custom baths or settings.
 There is no app account or developer calculation/history server. Advertising
 services in free Android and web editions process the information described
 below; this is separate from your on-device calculations and history.
+Ionforge Apps does not receive or sell your calculations or collect personal
+details through the calculator. This is not a claim that Google, our website
+host or support email processes no personal data.
+
+The Android app requests no camera, location, contacts, microphone or
+file/storage permissions. Its merged permissions include network access and
+connection state for ads and purchases, Play billing, advertising ID and
+AdServices permissions, SDK wake-lock/foreground-service support, and a
+signature-only private receiver permission. No GPS permission is requested;
+Google may still infer approximate location from IP addresses as described below.
 
 ## Advertising and consent
 
-Free Android versions (Google Play and direct/Indus APKs) show ads served by
+The free Android app on Google Play shows ads served by
 Google AdMob when configured. Google and its advertising partners may collect
 and share the advertising ID, IP address and IP-derived approximate location,
 app interactions, and app/device diagnostics for advertising, frequency capping,
@@ -36,8 +46,10 @@ Users in the EEA, UK and Switzerland receive a consent choice through Google's
 consent tools. On Android, reopen **Privacy options / Ad consent** in Settings
 when available. On web, use the privacy choices offered by Google's certified
 consent management platform. Consent choices may affect ad availability and
-personalisation. Pro, including a valid direct license, removes all ads
-immediately; Windows, macOS and iOS do not request ads.
+personalisation. Pro removes Android ads immediately; Windows, macOS and iOS
+do not request ads. The web version offers free tools only; a Play purchase
+does not transfer to the web version. Web ads are currently disabled and may
+be enabled only with the configuration and consent controls described here.
 
 See Google's “How Google uses information from sites or apps that use our
 services”: https://policies.google.com/technologies/partner-sites and Google's
@@ -56,22 +68,14 @@ data, including saved inputs and preferences. Reset also removes unreadable
 data set aside by the app. Clearing browser/app storage or uninstalling may
 remove local data. Browser storage can also be evicted by the browser.
 
-On store editions, the app also saves its Pro entitlement status, the original
-Apple trial purchase date (if any), and the latest locally observed date.
-These stay on your device so purchased access works offline and an observed
-trial expiry is not reversed by a clock change. No account, payment-card
-details or purchase receipt is saved in calculator exports. Resetting
-calculations and settings does not erase the purchase/trial record or restart
-a trial. Uninstalling or clearing app storage can remove that local record;
-Restore purchases obtains your purchases again from the applicable store.
-
-On direct editions (APK, Indus Appstore, Microsoft Store and web), the app saves
-your signed license locally and verifies it offline. It contains only the
-product/version, payment ID and payment time, never an email or card details.
-You can remove it in Settings without deleting history or custom baths. Reset
-of calculator data preserves the license; clearing app/browser storage may not.
-Keep a private copy or recover it on the website. Licenses are not exported
-with calculator data.
+On the Play edition, the app also saves its Pro entitlement status and locally
+observed dates so cached purchased access works offline. No account, card or
+UPI details or purchase receipt is saved in calculator exports. Resetting
+calculations and settings does not erase the purchase record. Uninstalling or
+clearing app storage can remove that local record; Restore purchases obtains
+eligible purchases again from Google Play. Restoring access does not restore
+deleted local calculations. Older stored licence/trial records, if present,
+are not uploaded or included in calculator exports.
 
 ## Exports, clipboard and backups
 
@@ -90,37 +94,27 @@ system, browser or chosen storage provider never makes a separate copy.
 
 ## Stores, websites and support
 
-The current free direct editions use website purchases processed by Razorpay
-under https://razorpay.com/privacy/. Razorpay receives checkout/payment details
-and keeps its own legally required records. The publisher does not receive card
-details. The stateless Cloudflare license service receives order/payment IDs,
-verifies payment with Razorpay and returns a signed key. Recovery additionally
-receives your receipt email for comparison with Razorpay. The service stores
-no records and adds no application logs or analytics; email is never included
-in the license. Cloudflare may process routine infrastructure requests under
-https://www.cloudflare.com/privacypolicy/. Razorpay and Cloudflare operate their
-own systems; no claim is made that their records are erased by our service.
-
-For store editions, Apple processes App Store purchases and the
-optional Apple trial, and Google processes Google Play purchases.
-Store purchase, restore and payment operations may need a
-connection and are governed by those stores' privacy and payment policies.
-They may also process platform diagnostics. On Android, the official Play
+Pro is sold only through Google Play Billing in the Android app. Google
+handles payment details; the app and Ionforge Apps do not receive your card or
+UPI details. Purchase, restore and payment operations may need a connection
+and are governed by Google's privacy and payment policies, including
+https://policies.google.com/privacy. Refunds follow Google Play's policy at
+https://support.google.com/googleplay/answer/2479637 and applicable law.
+Google may also process platform diagnostics. On Android, the official Play
 Billing SDK includes Google's network transport for store operational
 communication and can access the network and connection state. The app does
 not provide your calculations, history or custom baths to this SDK.
-The publisher does not receive your payment-card details through Plates Lab Pro.
-There is no app account system. The direct app
-does not contact the license service to activate or check a saved license.
+There is no app account system or active website checkout/licence service in
+the app's purchase flow.
 
 The website and web app at
 https://abhishekkr3003.github.io/plateslab/ are hosted on GitHub Pages.
 GitHub may process routine request information, including IP addresses, for
 service operation and security under https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
 Static website pages add no advertising or external fonts. The free web app
-uses AdSense as described above; Pro removes its ad slots. The purchase
-page loads Razorpay Checkout only when you choose to buy; Razorpay may use its
-own necessary payment/security cookies and storage. The web
+may use AdSense when configured as described above; Play purchases do not
+remove web ads. The Get Pro page explains the Google Play purchase and does
+not run a checkout or collect payment details. The web
 app uses browser storage and an offline cache. Opening a hosted privacy or
 support page is separate from the offline native app; the native app does not
 load that page automatically. GitHub controls its own hosting logs and retention.

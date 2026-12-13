@@ -23,10 +23,16 @@
 
   <style>
     html,body{margin:0;height:100%;background:#111416}
-    @media (prefers-color-scheme: light){html,body{background:#F5F4F0}}
+    #app-loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#a9b4bc;font:12px sans-serif}
+    #app-loading p{position:absolute;bottom:24px;text-align:center;width:100%}
+    @media (prefers-color-scheme: light){html,body{background:#F5F4F0}#app-loading{color:#56605c}}
   </style>
 </head>
 <body>
+  <div id="app-loading" role="status" aria-label="Loading Plates Lab Pro">
+    <img src="icons/Icon-192.png" width="72" height="72" alt="">
+    <p>Made with ❤️ in India</p>
+  </div>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

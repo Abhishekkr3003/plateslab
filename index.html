@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#F5F4F0">
-  <meta name="description" content="Offline electroplating estimates, Hull Cell visualisation and clear unit conversions. Free Android APK and web app, with optional Pro.">
+  <meta name="description" content="Offline electroplating estimates and clear unit conversions. Free web tools; optional Pro in the Android app on Google Play.">
   <title>Plates Lab Pro — Electroplating calculations, made clear.</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
   <link rel="canonical" href="https://abhishekkr3003.github.io/plateslab/">
+  <script type="module" src="play-listing.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap" aria-label="Main"><a class="brand" href="./"><img src="assets/icon.png" alt="" width="44" height="44">Plates Lab <span class="brand-pro">PRO</span></a><div class="navlinks"><a href="#features">The tools</a><a href="support.html">Support</a><a href="app/">Web app ↗</a></div></nav></header>
 <main id="main">
 <div class="hero"><div class="wrap hero-grid">
-  <div><div class="eyebrow">Built for a clearer working day</div><h1>A little less<br>arithmetic.<br>A lot more clarity.</h1><p class="lead">Electroplating estimates and unit conversions, with the assumptions in view. On your device. Ready offline.</p><div class="buttons"><a class="button" href="app/">Open the free web app →</a><a class="button secondary" href="#get">Download Android APK</a></div><p class="note">No account. Android Free has ads when available; Pro removes ads. The current web build has no ads. No subscription.</p></div>
+  <div><div class="eyebrow">Built for a clearer working day</div><h1>A little less<br>arithmetic.<br>A lot more clarity.</h1><p class="lead">Electroplating estimates and unit conversions, with the assumptions in view. On your device. Ready offline.</p><div class="buttons"><a class="button" href="app/">Open the free web app →</a><span class="coming" data-play-listing aria-disabled="true">Coming soon on Google Play</span></div><p class="note">No account. Android Free has ads when available; Pro removes Android ads. The current web build has ads off. No subscription.</p></div>
   <div class="hero-art" aria-label="Illustrative copper thickness estimate"><div class="art-top"><img src="assets/icon.png" width="62" height="62" alt=""><div><strong>Plates Lab Pro</strong><br><span>THICKNESS ESTIMATE</span></div></div><div class="result"><small>Copper · Cu²⁺</small><strong>13.23 µm</strong><p>2 A/dm² · 30 min · 100% efficiency</p></div><p class="art-footer">Average estimate, not a guaranteed minimum.<br>Theoretical efficiency — adjust for your process.</p></div>
 </div></div>
 <section id="features"><div class="wrap"><div class="eyebrow">The toolkit</div><h2>From an input to an insight.</h2><p class="section-intro">Purposeful tools for professional reference, study and independent checks. Explicit units, editable efficiency and a trail of the inputs behind each result.</p><div class="grid">
@@ -27,16 +28,24 @@
 </div></div></section>
 <section class="contrast" id="editions"><div class="wrap"><div class="eyebrow">Choose your toolkit</div><h2>Free where you start.<br>Pro when you need more.</h2><div class="comparison">
 <article class="plan"><h3>Free <span class="pill">Always useful</span></h3><ul><li>Thickness and Time with built-in species</li><li>Six unit-conversion categories</li><li>Settings, help, model notes and legal information</li><li>No account; ads when configured</li></ul></article>
-<article class="plan pro"><h3>Pro features <span class="pill">One-time purchase</span></h3><ul><li>Weight and Efficiency modes</li><li>Hull Cell visualisation</li><li>Custom baths and effective-species models</li><li>Searchable history, import and export</li></ul><p class="note">₹999 once through Razorpay. No subscription or trial. Your signed key unlocks Pro offline in the direct Android, Windows and web editions.</p><a class="button" href="buy.html">Get Pro / recover your key →</a></article>
-</div><p class="note edition-note">Free to download. Free tools remain free. Keep a private copy of your license and receipt email. No app account is needed.</p></div></section>
-<section><div class="wrap"><div class="eyebrow">A closer look</div><h2>Designed around the work.</h2><p class="section-intro">Actual app screens. Pro features shown require a Pro license.</p><div class="shots">
+<article class="plan pro"><h3>Pro features <span class="pill">One-time purchase</span></h3><ul><li>No ads in the Android app</li><li>Weight and Efficiency modes</li><li>Hull Cell visualisation</li><li>Custom baths and effective-species models</li><li>Searchable history, import and export</li></ul><p class="note">Pro is a one-time purchase in the Android app on Google Play. Purchases don't transfer to the web version. No subscription or Android trial.</p><a class="button" href="buy.html">Explore Pro →</a></article>
+</div><p class="note edition-note">Free tools remain free. No app account or sign-up is needed. The web version offers the free tools only.</p></div></section>
+<section id="safe-private"><div class="wrap"><div class="eyebrow">In plain language</div><h2>Safe &amp; private</h2>
+<ul class="privacy-points">
+<li>Works offline after setup. Calculations, history and custom baths stay on your device. No account or sign-up.</li>
+<li>Ionforge Apps does not receive or sell your calculations or collect personal details through the calculator. Support email and website visits have separate processing.</li>
+<li>Free Android uses Google AdMob; web ads, when enabled, use AdSense. Google may process device identifiers and other ad data. Consent choices are offered where required; Pro removes Android ads.</li>
+<li>Google Play handles Pro purchases; the app never sees your card or UPI details.</li>
+<li>Android permissions include network access, billing, advertising ID/AdServices and SDK wake-lock/foreground-service support. No camera, location, contacts, microphone or file/storage permissions.</li>
+<li>Based on published electrochemistry (Faraday's law). Results are estimates; follow your lab or shop procedures and supplier SDS.</li>
+</ul><p>Read the <a href="privacy.html">Privacy policy</a> for ad processing, local storage, exports and support details.</p></div></section>
+<section><div class="wrap"><div class="eyebrow">A closer look</div><h2>Designed around the work.</h2><p class="section-intro">Actual app screens. Pro features shown require the Android Pro purchase on Google Play.</p><div class="shots">
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calculator-dark.png"><img src="assets/calculator.png" alt="Plates Lab Pro calculator showing a copper thickness estimate" width="1080" height="1920"></picture><figcaption>Inputs and assumptions, together.</figcaption></figure>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hull-dark.png"><img src="assets/hull.png" alt="Hull Cell current-density visualisation in Plates Lab Pro" width="1080" height="1920"></picture><figcaption>Explore the Hull Cell panel.</figcaption></figure>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conversions-dark.png"><img src="assets/conversions.png" alt="Plates Lab Pro unit-conversion tool" width="1080" height="1920"></picture><figcaption>Keep every unit explicit.</figcaption></figure>
 </div></div></section>
-<section id="get"><div class="wrap"><div class="eyebrow">Bring clarity along</div><h2 class="tagline">Start free.<br>Take the tools offline.</h2><div class="storelinks"><a class="button" href="https://github.com/Abhishekkr3003/plateslab/releases/download/v1.1.0/plates-lab-1.1.0-direct.apk">Download v1.1.0 for Android (APK)</a><a class="button secondary" href="app/">Open the web app →</a><span class="coming">Microsoft Store — coming soon</span><span class="coming">Indus Appstore — coming soon</span></div><p class="note">Android: allow “Install unknown apps” for your browser to install, then turn that permission off. Updates are installed manually with the same signing key. <a href="https://github.com/Abhishekkr3003/plateslab/releases/tag/v1.0.0">Previous release: v1.0.0</a>.</p>
-<p class="checksum">APK SHA-256: <code>5e0ffb225900ab379a826c60dd2f72ccf75fc02a439e5c628ad5f2e86e64fe21</code>. Compare using <code>sha256sum</code> (Linux), <code>shasum -a 256</code> (Mac) or <code>Get-FileHash -Algorithm SHA256</code> (Windows).</p>
+<section id="get"><div class="wrap"><div class="eyebrow">Bring clarity along</div><h2 class="tagline">Start free.<br>Take the tools offline.</h2><div class="storelinks"><span class="coming" data-play-listing aria-disabled="true">Coming soon on Google Play</span><a class="button secondary" href="app/">Open the free web app →</a></div><p class="note">Pro is available only as an in-app purchase in the Android app on Google Play once the listing launches. The web version stays Free.</p>
 <p>iPhone / iPad / Mac: <a href="app/">use the web app</a> → Share → Add to Home Screen (Mac Safari: Add to Dock).</p><p class="disclaimer">Results are estimates, not process approval or safety advice. Independently verify inputs, units and measurements. Do not use Plates Lab Pro to certify safety-critical parts or regulatory compliance. The web app needs one successful online load before offline use; browser storage can be cleared or evicted.</p></div></section>
 </main>
-<footer><div class="wrap footer-grid"><span>© 2026 Ionforge Apps · Made with care, not trackers.</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="support.html">Contact &amp; delivery</a></div></div></footer>
+<footer><div class="wrap footer-grid"><span>© 2026 Ionforge Apps</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="support.html">Contact</a></div></div><p class="made-in-india">Made with ❤️ in India</p></footer>
 </body></html>
