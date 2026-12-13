@@ -177,8 +177,8 @@
     },
     {
       "url": "favicon.png",
-      "hash": "e9349449",
-      "size": 659,
+      "hash": "c1c1841e",
+      "size": 869,
       "urlHashed": false
     },
     {
@@ -189,49 +189,49 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "c60c20fe",
+      "hash": "562dce09",
       "size": 14750,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-192.png",
-      "hash": "3d8e9128",
-      "size": 1689,
+      "hash": "5c572d1b",
+      "size": 2506,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-512.png",
-      "hash": "0fe5d1d6",
-      "size": 4030,
+      "hash": "56387903",
+      "size": 4736,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-192.png",
-      "hash": "3ff4c543",
-      "size": 2126,
+      "hash": "3a28474b",
+      "size": 2576,
       "urlHashed": false
     },
     {
       "url": "icons/Icon-maskable-512.png",
-      "hash": "be4b6a31",
-      "size": 4170,
+      "hash": "9ee9e2ff",
+      "size": 5040,
       "urlHashed": false
     },
     {
       "url": "index.html",
-      "hash": "a47acc58",
-      "size": 1321,
+      "hash": "5faccb3b",
+      "size": 1406,
       "urlHashed": false
     },
     {
-      "url": "main.dart.d5027b29.js",
-      "hash": "d5027b29",
-      "size": 4159851,
+      "url": "main.dart.a1d00dee.js",
+      "hash": "a1d00dee",
+      "size": 4161807,
       "urlHashed": true
     },
     {
       "url": "manifest.json",
-      "hash": "10a5e907",
+      "hash": "293c06da",
       "size": 1015,
       "urlHashed": false
     },
