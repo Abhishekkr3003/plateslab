@@ -32,6 +32,14 @@ calculations and settings does not erase the purchase/trial record or restart
 a trial. Uninstalling or clearing app storage can remove that local record;
 Restore purchases obtains your purchases again from the applicable store.
 
+On direct editions (APK, Indus Appstore, Microsoft Store and web), the app saves
+your signed license locally and verifies it offline. It contains only the
+product/version, payment ID and payment time, never an email or card details.
+You can remove it in Settings without deleting history or custom baths. Reset
+of calculator data preserves the license; clearing app/browser storage may not.
+Keep a private copy or recover it on the website. Licenses are not exported
+with calculator data.
+
 ## Exports, clipboard and backups
 
 Export data copies history and custom baths as JSON to your clipboard.
@@ -49,24 +57,37 @@ system, browser or chosen storage provider never makes a separate copy.
 
 ## Stores, websites and support
 
-Apple processes App Store purchases and the optional Apple trial, Google
-processes Google Play purchases, and Microsoft processes paid Microsoft Store
-app purchases. Store purchase, restore and payment operations may need a
+The current free direct editions use website purchases processed by Razorpay
+under https://razorpay.com/privacy/. Razorpay receives checkout/payment details
+and keeps its own legally required records. The publisher does not receive card
+details. The stateless Cloudflare license service receives order/payment IDs,
+verifies payment with Razorpay and returns a signed key. Recovery additionally
+receives your receipt email for comparison with Razorpay. The service stores
+no records and adds no application logs or analytics; email is never included
+in the license. Cloudflare may process routine infrastructure requests under
+https://www.cloudflare.com/privacypolicy/. Razorpay and Cloudflare operate their
+own systems; no claim is made that their records are erased by our service.
+
+For deferred store editions, Apple processes App Store purchases and the
+optional Apple trial, and Google processes Google Play purchases.
+Store purchase, restore and payment operations may need a
 connection and are governed by those stores' privacy and payment policies.
 They may also process platform diagnostics. On Android, the official Play
 Billing SDK includes Google's network transport for store operational
 communication and can access the network and connection state. The app does
 not provide your calculations, history or custom baths to this SDK.
 The publisher does not receive your payment-card details through Plates Lab.
-There is no developer-operated purchase server, account system, analytics or
-advertising SDK.
+There is no app account system, analytics or advertising SDK. The direct app
+does not contact the license service to activate or check a saved license.
 
-The website and free web demo at
+The website and web app at
 https://abhishekkr3003.github.io/plateslab/ are hosted on GitHub Pages.
 GitHub may process routine request information, including IP addresses, for
 service operation and security under https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
-The website adds no trackers, analytics, external fonts or cookies. The web
-demo uses browser storage and an offline cache. Opening a hosted privacy or
+The website adds no advertising, analytics or external fonts. The purchase
+page loads Razorpay Checkout only when you choose to buy; Razorpay may use its
+own necessary payment/security cookies and storage. The web
+app uses browser storage and an offline cache. Opening a hosted privacy or
 support page is separate from the offline native app; the native app does not
 load that page automatically. GitHub controls its own hosting logs and retention.
 

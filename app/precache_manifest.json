@@ -2,27 +2,27 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bin.8aef8dad.json",
-      "hash": "8aef8dad",
-      "size": 1430,
-      "urlHashed": true
-    },
-    {
-      "url": "assets/AssetManifest.ffed01f1.bin",
-      "hash": "ffed01f1",
+      "url": "assets/AssetManifest.bea5bba2.bin",
+      "hash": "bea5bba2",
       "size": 1070,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.919fa2d5.json",
-      "hash": "919fa2d5",
+      "url": "assets/AssetManifest.bin.86028ce3.json",
+      "hash": "86028ce3",
+      "size": 1430,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.318e5a4a.json",
+      "hash": "318e5a4a",
       "size": 866,
       "urlHashed": true
     },
     {
-      "url": "assets/NOTICES.d87ce8db",
-      "hash": "d87ce8db",
-      "size": 1401719,
+      "url": "assets/NOTICES.9822643e",
+      "hash": "9822643e",
+      "size": 1411998,
       "urlHashed": true
     },
     {
@@ -74,21 +74,21 @@
       "urlHashed": true
     },
     {
-      "url": "assets/docs/PRIVACY_POLICY.e959bfa7.md",
-      "hash": "e959bfa7",
-      "size": 4603,
+      "url": "assets/docs/PRIVACY_POLICY.9781a643.md",
+      "hash": "9781a643",
+      "size": 6039,
       "urlHashed": true
     },
     {
-      "url": "assets/docs/TERMS.b48c7675.md",
-      "hash": "b48c7675",
-      "size": 5725,
+      "url": "assets/docs/TERMS.6dbeaba7.md",
+      "hash": "6dbeaba7",
+      "size": 7135,
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.8f0db1c8.otf",
-      "hash": "8f0db1c8",
-      "size": 7080,
+      "url": "assets/fonts/MaterialIcons-Regular.e6aebb0e.otf",
+      "hash": "e6aebb0e",
+      "size": 7224,
       "urlHashed": true
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "41e8940e",
+      "hash": "5a3fbb45",
       "size": 14750,
       "urlHashed": false
     },
@@ -170,9 +170,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.40407613.js",
-      "hash": "40407613",
-      "size": 4013947,
+      "url": "main.dart.c2438a87.js",
+      "hash": "c2438a87",
+      "size": 4061310,
       "urlHashed": true
     },
     {
