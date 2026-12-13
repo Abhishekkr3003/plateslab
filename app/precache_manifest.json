@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.bin.8aef8dad.json",
+      "hash": "8aef8dad",
+      "size": 1430,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.ffed01f1.bin",
+      "hash": "ffed01f1",
+      "size": 1070,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.919fa2d5.json",
+      "hash": "919fa2d5",
+      "size": 866,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.d87ce8db",
+      "hash": "d87ce8db",
+      "size": 1401719,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_mono/IBMPlexMono-Medium.a9b4c49b.ttf",
+      "hash": "a9b4c49b",
+      "size": 136704,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_mono/IBMPlexMono-Regular.6a3412f0.ttf",
+      "hash": "6a3412f0",
+      "size": 135580,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_mono/IBMPlexMono-SemiBold.d3c38e55.ttf",
+      "hash": "d3c38e55",
+      "size": 140216,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/inter/Inter-Medium.97ad806f.ttf",
+      "hash": "97ad806f",
+      "size": 417300,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/inter/Inter-Regular.40d692fc.ttf",
+      "hash": "40d692fc",
+      "size": 411640,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/inter/Inter-SemiBold.78a843fa.ttf",
+      "hash": "78a843fa",
+      "size": 419744,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/licenses/IBMPlexMono-OFL.7e6b2818.txt",
+      "hash": "7e6b2818",
+      "size": 4456,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/licenses/Inter-OFL.262481e8.txt",
+      "hash": "262481e8",
+      "size": 4380,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/docs/PRIVACY_POLICY.e959bfa7.md",
+      "hash": "e959bfa7",
+      "size": 4603,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/docs/TERMS.b48c7675.md",
+      "hash": "b48c7675",
+      "size": 5725,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.8f0db1c8.otf",
+      "hash": "8f0db1c8",
+      "size": 7080,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "876ae150",
+      "size": 1112,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "41e8940e",
+      "size": 14750,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "4066a074",
+      "size": 6275,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "f8d44cb3",
+      "size": 15652,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "c7e36e24",
+      "size": 3077,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "e8722ada",
+      "size": 8384,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "27cead8a",
+      "size": 1321,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.40407613.js",
+      "hash": "40407613",
+      "size": 4013947,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "25d929a5",
+      "size": 1015,
+      "urlHashed": false
+    },
+    {
+      "url": "offline_sw.js",
+      "hash": "ce3fe9f9",
+      "size": 2538,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "08799f5b",
+      "size": 90,
+      "urlHashed": false
+    }
+  ]
+}
